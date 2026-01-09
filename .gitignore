@@ -1,0 +1,10 @@
+__pycache__/
+*.csv
+!symbols_valid_meta.csv
+output/
+outputs/
+*.txt
+!requirements.txt
+!README.md
+.DS_Store
+.vscode/
